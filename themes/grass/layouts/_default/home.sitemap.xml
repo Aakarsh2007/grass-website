@@ -1,7 +1,7 @@
 {{ printf "<?xml version=\"1.0\" encoding=\"utf-8\" ?>" | safeHTML }}
   <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
    <sitemap>
-      <loc>https://grass.osgeo.org/sitemap_hugo.xml</loc>
+      <loc>{{ "sitemap_hugo.xml" | absURL }}</loc>
    </sitemap>
    <sitemap>
       <loc>https://grass.osgeo.org/grass-stable/manuals/sitemap.xml</loc>
