@@ -7,6 +7,7 @@ topic: true
 weight: 2
 aliases:
     - /learn/newcomers
+    - /documentation/first-time-users/index.html
 ---
 
 
